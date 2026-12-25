@@ -1,0 +1,7 @@
+@import "tailwindcss";
+html{scroll-behavior:smooth;color-scheme:dark}
+body{background:#000;color:#e8e8ee;font-family:'Space Grotesk',system-ui,sans-serif}
+.panel{@apply rounded-xl border border-white/10 bg-[#101014]/90 backdrop-blur p-4}
+.field{@apply w-full rounded-lg border border-white/10 bg-black p-3}
+.btn{@apply inline-block rounded-lg bg-linear-to-r from-blue-600 to-violet-600 px-4 py-2 font-medium transition hover:brightness-125 active:scale-95 disabled:opacity-50}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
